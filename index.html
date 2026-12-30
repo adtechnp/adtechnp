@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADTech NP | Technology & Innovation</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #080d19;
+    color: white;
+}
+
+/* Navigation */
+header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.03);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #00d4ff;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+    background:
+        radial-gradient(circle at center,
+        rgba(0, 212, 255, 0.13),
+        transparent 55%);
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #00d4ff;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #aab7ca;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* Center Image */
+.hero-image {
+    width: 350px;
+    max-width: 85%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 2px solid rgba(0,212,255,0.5);
+    box-shadow: 0 0 50px rgba(0,212,255,0.2);
+    transition: 0.4s;
+}
+
+.hero-image:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 70px rgba(0,212,255,0.4);
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 32px;
+    background: #00d4ff;
+    color: #080d19;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* About Section */
+.about {
+    padding: 80px 10%;
+    text-align: center;
+    background: #0d1525;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about h2 span {
+    color: #00d4ff;
+}
+
+.about p {
+    color: #aab7ca;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #8794a8;
+    font-size: 13px;
+    background: #080d19;
+}
+
+footer span {
+    color: #00d4ff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 9px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 80vh;
+    }
+
+    .hero-image {
+        width: 280px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <div class="logo">ADTECH <span>NP.</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Main Hero -->
+<section class="hero" id="home">
+
+    <h1>Welcome to <span>ADTECH NP</span></h1>
+
+    <p>
+        Exploring technology, creativity and innovation.
+        Building a smarter digital future through modern technology.
+    </p>
+
+    <img
+        src="https://avatars.githubusercontent.com/u/208157419?s=400&u=48816c4116b2350361e5d40fb324ad6fe5293435&v=4"
+        alt="ADTECH NP Logo"
+        class="hero-image"
+    >
+
+    <a href="#about" class="btn">Explore More →</a>
+
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+
+    <h2>About <span>ADTECH NP</span></h2>
+
+    <p>
+        Welcome to ADTECH NP. We believe in the power of technology
+        and innovation to create opportunities, inspire creativity,
+        and connect people in the digital world.
+    </p>
+
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+    <p>© 2026 <span>ADTECH NP</span>. All Rights Reserved.</p>
+    <p style="margin-top: 8px;">Designed with creativity & technology.</p>
+</footer>
+
+</body>
+</html>
